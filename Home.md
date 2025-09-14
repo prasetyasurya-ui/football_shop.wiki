@@ -1,0 +1,1 @@
+Welcome to the football_shop wiki!
