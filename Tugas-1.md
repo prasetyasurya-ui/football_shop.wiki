@@ -1,12 +1,8 @@
 ⚽ Wolverhampton Shop - Proyek Django
 
-Selamat datang di repositori Wolverhampton Shop, sebuah aplikasi web e-commerce sederhana yang dibangun menggunakan framework Django. Proyek ini dikembangkan sebagai bagian dari tugas mata kuliah Pengembangan Berbasis Platform (PBP).
-
 **[🔗 Kunjungi Aplikasi yang Sudah Deploy](https://prasetya-surya-footballshop.pbp.cs.ui.ac.id/)**
 
 ## Langkah-Langkah Implementasi
-
-Berikut adalah rincian langkah demi langkah dalam membangun proyek ini dari awal hingga deployment.
 
 ### 1. Inisialisasi Proyek dan Lingkungan
 Langkah pertama adalah menyiapkan fondasi proyek yang bersih dan terisolasi.
@@ -28,7 +24,6 @@ Aplikasi yang sudah selesai dikembangkan kemudian di-deploy agar bisa diakses se
 ---
 
 ## Pembuatan Aplikasi `main`
-Aplikasi inti bernama `main` dibuat untuk menangani fungsionalitas utama toko.
 - Membuat app main dengan command `python manage.py startapp main` dan daftarkan ke installed Apps di settings.py
 
 ## Melakukan Routing pada proyek agar dapat menjalankan aplikasi main
